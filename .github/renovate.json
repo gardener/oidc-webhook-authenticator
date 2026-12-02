@@ -2,6 +2,6 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "enabledManagers": ["github-actions"],
   "extends": [
-    "helpers:pinGitHubActionDigests"
+    "github>gardener/ci-infra//config/renovate/recommended.json5"
   ]
 }
