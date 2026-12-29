@@ -33,3 +33,5 @@ jobs:
       release-commit-target: branch
       next-version: ${{ inputs.next-version }}
       slack-channel-id: C9CEBQPGE # #sap-tech-gardener
+      create-release-branch: true
+      cleanup-release-branches: true
